@@ -41,11 +41,50 @@ body {
   color: var(--zbd-accent-text) !important;
 }
 
-/* ---------- Home Listing Cards (Editorial Neo-Zine) ---------- */
-#listing-listing {
-  margin-top: 1.5rem;
+/* ---------- Minimal Magazine Masthead (Home Hero) ---------- */
+.zbd-masthead {
+  border-top: 4px solid var(--zbd-border);
+  border-bottom: 2px solid var(--zbd-border);
+  padding: 1.5rem 0 1.45rem 0;
+  margin-top: 0.5rem;
+  margin-bottom: 2.2rem;
 }
 
+.zbd-masthead-title {
+  font-family: "Syne", "Noto Sans SC", sans-serif;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  margin: 0;
+  color: var(--zbd-ink);
+}
+
+.zbd-badge {
+  display: inline-block;
+  vertical-align: super;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 0.22rem 0.5rem;
+  margin-left: 0.5rem;
+  background-color: var(--zbd-accent);
+  color: var(--zbd-accent-ink);
+  text-transform: uppercase;
+}
+
+.zbd-masthead-sub {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.88rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--zbd-muted);
+  margin: 0.7rem 0 0 0;
+}
+
+/* ---------- Home Listing Cards (Editorial Neo-Zine) ---------- */
 .quarto-listing-default .quarto-post {
   background-color: var(--zbd-surface);
   border: 1.5px solid var(--zbd-border) !important;
