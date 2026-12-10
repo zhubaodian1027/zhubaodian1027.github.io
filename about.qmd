@@ -1,0 +1,15 @@
+---
+title: "About"
+about:
+  template: jolla
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/zhubaodian1027
+    # 绑定 X 账号后取消注释并填入 handle：
+    # - icon: twitter-x
+    #   text: X
+    #   href: https://x.com/your-handle
+---
+
+**珠宝店札记** —— 记录 coding、research 笔记、论文拆解与开源工程实验。

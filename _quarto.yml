@@ -1,0 +1,39 @@
+project:
+  type: website
+
+website:
+  title: "珠宝店札记"
+  description: "Coding、Research、论文拆解与工程实验笔记。"
+  site-url: "https://zhubaodian1027.github.io"
+  open-graph: true
+  twitter-card: true
+  navbar:
+    right:
+      - text: "About"
+        href: about.qmd
+      - icon: github
+        href: https://github.com/zhubaodian1027
+      # 绑定 X 账号后取消注释并填入 handle：
+      # - icon: twitter-x
+      #   href: https://x.com/your-handle
+      - icon: rss
+        href: index.xml
+  # 启用 Giscus 评论区（已为仓库开启 Discussions，访问 https://giscus.app/ 安装 Giscus App 后取消下方注释即可）：
+  # comments:
+  #   giscus:
+  #     repo: "zhubaodian1027/zhubaodian1027.github.io"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    code-overflow: wrap
+    number-sections: false
+
+execute:
+  freeze: auto
