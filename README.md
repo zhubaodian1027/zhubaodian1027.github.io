@@ -1,4 +1,4 @@
-# 珠宝店札记
+# 珠宝店札记 (jewelryonsale)
 
 基于 Quarto + GitHub Pages 的个人 coding / research 博客：https://zhubaodian1027.github.io
 

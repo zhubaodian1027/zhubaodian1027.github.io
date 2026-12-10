@@ -1,7 +1,7 @@
 ---
-title: "About"
+title: "珠宝店札记"
 about:
-  template: trestles
+  template: jolla
   links:
     - icon: github
       text: GitHub
@@ -11,11 +11,3 @@ about:
     #   text: X
     #   href: https://x.com/your-handle
 ---
-
-**珠宝店札记** —— 一份偏向 coding 与 research 的个人技术刊物。
-
-这里主要写：
-
-- **论文与算法拆解**：不复读摘要，重点写直觉、公式推导与复现细节；
-- **Coding 与工程实验**：Benchmark、架构折腾、工具链与真实踩坑；
-- **一手笔记**：所有能复现的代码与实验记录尽量同步放在 GitHub。

@@ -8,14 +8,14 @@ project:
 
 website:
   title: "珠宝店札记"
-  description: "Coding、Research、论文拆解与工程实验笔记。"
+  description: "珠宝店札记 (jewelryonsale)"
   site-url: "https://zhubaodian1027.github.io"
   favicon: favicon.svg
   open-graph: true
   twitter-card: true
   page-footer:
-    left: "珠宝店札记 // CODING & RESEARCH ZINE"
-    right: "BUILT WITH QUARTO · GITHUB PAGES"
+    left: "珠宝店札记 · JEWELRYONSALE"
+    right: "GITHUB PAGES"
   navbar:
     right:
       - text: "INDEX"

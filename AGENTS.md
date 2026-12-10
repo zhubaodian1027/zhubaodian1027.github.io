@@ -1,6 +1,6 @@
-# 珠宝店札记 — Agent 仓库约定
+# 珠宝店札记 (jewelryonsale) — Agent 仓库约定
 
-本仓库是 Quarto 个人博客 **珠宝店札记**（线上地址：`https://zhubaodian1027.github.io/`，GitHub 仓库：`zhubaodian1027/zhubaodian1027.github.io`）。
+本仓库是 Quarto 个人博客 **珠宝店札记**（英文名：`jewelryonsale`，线上地址：`https://zhubaodian1027.github.io/`，GitHub 仓库：`zhubaodian1027/zhubaodian1027.github.io`）。
 
 ## 发新文章标准流程
 
