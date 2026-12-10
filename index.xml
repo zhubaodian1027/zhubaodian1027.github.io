@@ -68,10 +68,7 @@ GPT 系专家直接走原生 Codex CLI 不仅更契合，还能用上 OS 内核�
 </section>
 
  ]]></description>
-  <category>coding</category>
-  <category>systems</category>
-  <category>tools</category>
-  <category>notes</category>
+  <category>blog</category>
   <guid>https://zhubaodian1027.github.io/posts/2026-12-10-commlaude/</guid>
   <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 </item>
@@ -173,9 +170,7 @@ font-style: inherit;">/</span> math.sqrt(d_k)</span></code></pre></div></div>
 Vaswani, Ashish, Noam Shazeer, Niki Parmar, et al. 2017. <span>“Attention Is All You Need.”</span> <em>Advances in Neural Information Processing Systems (NeurIPS)</em>.
 </div>
 </div></section></div> ]]></description>
-  <category>research</category>
-  <category>coding</category>
-  <category>notes</category>
+  <category>blog</category>
   <guid>https://zhubaodian1027.github.io/posts/2026-12-10-hello-quarto/</guid>
   <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 </item>
