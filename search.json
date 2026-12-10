@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Posts",
-    "section": "",
-    "text": "Hello Quarto：我的第一篇研究与工程笔记\n\n\n\nresearch\n\ncoding\n\nnotes\n\n\n\n\n演示数学公式、代码块、侧边批注、流程图与 BibTeX 论文引用的写作模板。\n\n\n\n\n\n\nDec 10, 2026\n\n1 min\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "珠宝店札记 —— 记录 coding、research 笔记、论文拆解与开源工程实验。"
-  },
-  {
     "objectID": "posts/2026-12-10-hello-quarto/index.html",
     "href": "posts/2026-12-10-hello-quarto/index.html",
     "title": "Hello Quarto：我的第一篇研究与工程笔记",
@@ -47,5 +33,19 @@
     "title": "Hello Quarto：我的第一篇研究与工程笔记",
     "section": "4. 原生 Mermaid 流程图",
     "text": "4. 原生 Mermaid 流程图\n\n\n\n\n\n\nflowchart LR\n  A[写代码 / 做实验] --&gt; B[整理成 .qmd 或 .ipynb]\n  B --&gt; C[GitHub Pages 自动构建]\n  C --&gt; D[X 分享 + Giscus 讨论]"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "珠宝店札记 —— 一份偏向 coding 与 research 的个人技术刊物。\n这里主要写：\n\n论文与算法拆解：不复读摘要，重点写直觉、公式推导与复现细节；\nCoding 与工程实验：Benchmark、架构折腾、工具链与真实踩坑；\n一手笔记：所有能复现的代码与实验记录尽量同步放在 GitHub。"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "珠宝店札记",
+    "section": "",
+    "text": "ISSUE 2026 // CODING & RESEARCH ZINE\n    ZHU BAO DIAN · OPEN FIELD NOTES\n  \n  \n    \n      \n        珠宝店札记ZINE\n      \n      记录代码实验、论文拆解、系统踩坑与工程直觉。少废话，多一手复现与真实结论。\n    \n    \n      CODING\n      RESEARCH\n      EXPERIMENTS\n    \n  \n\n\n\n\n\n\n\n\n\n\nHello Quarto：我的第一篇研究与工程笔记\n\n\n\nresearch\n\ncoding\n\nnotes\n\n\n\n\n演示数学公式、代码块、侧边批注、流程图与 BibTeX 论文引用的写作模板。\n\n\n\n\n\n\nDec 10, 2026\n\n1 min\n\n\n\n\nNo matching items"
   }
 ]

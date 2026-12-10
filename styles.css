@@ -1,15 +1,334 @@
-/* 中英文混排与代码块基础优化 */
+/* =========================================================
+   珠宝店札记 — Editorial Streetwear Zine Stylesheet
+   ========================================================= */
+
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
-  line-height: 1.75;
+  line-height: 1.78;
+  letter-spacing: 0.01em;
+  background-color: var(--zbd-bg);
+  color: var(--zbd-ink);
+  -webkit-font-smoothing: antialiased;
 }
 
-code, pre {
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
-    "Liberation Mono", "Courier New", monospace;
+/* ---------- Navbar ---------- */
+.navbar {
+  border-bottom: 2px solid var(--zbd-border);
+  padding-top: 0.85rem;
+  padding-bottom: 0.85rem;
+  background-color: var(--zbd-bg) !important;
+}
+
+.navbar-brand,
+.navbar-title {
+  font-family: "Syne", "Noto Sans SC", sans-serif;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  font-size: 1.15rem;
+  color: var(--zbd-ink) !important;
+  text-transform: uppercase;
+}
+
+.navbar .nav-link {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--zbd-ink) !important;
+}
+
+.navbar .nav-link:hover {
+  color: var(--zbd-accent-text) !important;
+}
+
+/* ---------- Magazine Masthead (Home Hero) ---------- */
+.zbd-masthead {
+  border-top: 4px solid var(--zbd-border);
+  border-bottom: 2px solid var(--zbd-border);
+  padding: 1.25rem 0 1.8rem 0;
+  margin-top: 0.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.zbd-masthead-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--zbd-muted);
+  padding-bottom: 0.9rem;
+  margin-bottom: 1.2rem;
+  border-bottom: 1px solid var(--zbd-hairline);
+}
+
+.zbd-masthead-grid {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.zbd-masthead-title {
+  font-family: "Syne", "Noto Sans SC", sans-serif;
+  font-size: clamp(2.6rem, 6vw, 4.4rem);
+  font-weight: 900;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  margin: 0;
+  color: var(--zbd-ink);
+}
+
+.zbd-badge {
+  display: inline-block;
+  vertical-align: super;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  padding: 0.22rem 0.5rem;
+  margin-left: 0.5rem;
+  background-color: var(--zbd-accent);
+  color: var(--zbd-accent-ink);
+  text-transform: uppercase;
+}
+
+.zbd-masthead-sub {
+  max-width: 34rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--zbd-muted);
+  margin: 0.9rem 0 0 0;
+}
+
+.zbd-masthead-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.zbd-tag-chip {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.6rem;
+  border: 1.5px solid var(--zbd-border);
+  color: var(--zbd-ink);
+  background: var(--zbd-surface);
+}
+
+/* ---------- Home Listing Cards (Editorial Neo-Zine) ---------- */
+.quarto-listing-default .quarto-post {
+  background-color: var(--zbd-surface);
+  border: 1.5px solid var(--zbd-border) !important;
+  padding: 1.5rem 1.65rem;
+  margin-bottom: 1.35rem !important;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.quarto-listing-default .quarto-post:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 var(--zbd-accent);
+  border-color: var(--zbd-border) !important;
+}
+
+.quarto-listing-default .quarto-post .listing-title {
+  font-family: "Syne", "Noto Sans SC", sans-serif;
+  font-weight: 800;
+  font-size: 1.38rem;
+  letter-spacing: -0.02em;
+  line-height: 1.3;
+  margin-bottom: 0.55rem;
+}
+
+.quarto-listing-default .quarto-post .listing-title a {
+  color: var(--zbd-ink);
+  text-decoration: none;
+}
+
+.quarto-listing-default .quarto-post:hover .listing-title a {
+  color: var(--zbd-accent-text);
+}
+
+.quarto-listing-default .quarto-post .listing-description {
+  color: var(--zbd-muted);
+  font-size: 0.95rem;
+  line-height: 1.65;
+  margin-bottom: 0.85rem;
+}
+
+.quarto-listing-default .quarto-post .metadata {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.76rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--zbd-muted);
+}
+
+/* ---------- Category Tags (Garment / Spec Label Style) ---------- */
+.quarto-category,
+.listing-category,
+.quarto-listing-category .category {
+  font-family: "JetBrains Mono", monospace !important;
+  font-size: 0.7rem !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  border-radius: 0 !important;
+  border: 1px solid var(--zbd-border) !important;
+  padding: 0.18rem 0.5rem !important;
+  background-color: transparent !important;
+  color: var(--zbd-ink) !important;
+  opacity: 1 !important;
+}
+
+.quarto-listing-category .category:hover,
+.quarto-listing-category .category.active {
+  background-color: var(--zbd-accent) !important;
+  color: var(--zbd-accent-ink) !important;
+  border-color: var(--zbd-accent) !important;
+}
+
+.quarto-listing-category-title {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 2px solid var(--zbd-border);
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.85rem;
+}
+
+/* ---------- Article Header & Body ---------- */
+header#title-block-header:empty {
+  display: none;
+}
+
+header#title-block-header {
+  border-bottom: 2px solid var(--zbd-border);
+  padding-bottom: 1.4rem;
+  margin-bottom: 2.2rem;
+}
+
+header#title-block-header h1.title {
+  font-family: "Syne", "Noto Sans SC", sans-serif;
+  font-size: clamp(1.95rem, 4vw, 2.85rem);
+  font-weight: 900;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.75rem;
+}
+
+header#title-block-header .description {
+  font-size: 1.05rem;
+  color: var(--zbd-muted);
+  margin-top: 0.5rem;
+}
+
+.quarto-title-meta {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-top: 1.1rem;
+}
+
+h2 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-top: 2.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1.5px solid var(--zbd-hairline);
+}
+
+h3 {
+  font-weight: 700;
+  margin-top: 1.9rem;
+}
+
+/* ---------- Pull Quotes & Callouts ---------- */
+blockquote {
+  border-left: 4px solid var(--zbd-accent);
+  padding: 0.6rem 1.25rem;
+  margin: 1.6rem 0;
+  background-color: var(--zbd-surface-muted);
+  color: var(--zbd-ink);
+  font-size: 1.02rem;
+}
+
+.callout {
+  border: 1.5px solid var(--zbd-border) !important;
+  border-left: 5px solid var(--zbd-accent) !important;
+  border-radius: 0 !important;
+  background-color: var(--zbd-surface) !important;
+}
+
+/* ---------- Code Blocks (Hardware Panel Aesthetic) ---------- */
+div.sourceCode {
+  border: 1.5px solid var(--zbd-border);
+  border-radius: 0;
+  margin: 1.35rem 0;
 }
 
 pre.sourceCode {
-  border-radius: 6px;
+  border-radius: 0;
+  padding: 1rem 1.15rem;
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+p code, li code {
+  padding: 0.12em 0.38em;
+  font-size: 0.86em;
+  border: 1px solid var(--zbd-hairline);
+}
+
+/* ---------- TOC Sidebar ---------- */
+nav#TOC {
+  font-size: 0.84rem;
+}
+
+nav#TOC h2#toc-title {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  border-bottom: 1.5px solid var(--zbd-border);
+  padding-bottom: 0.35rem;
+}
+
+nav#TOC a.nav-link.active {
+  color: var(--zbd-accent-text) !important;
+  border-left-color: var(--zbd-accent) !important;
+  font-weight: 600;
+}
+
+/* ---------- Margin Notes ---------- */
+.column-margin {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--zbd-muted);
+  border-left: 2px solid var(--zbd-accent);
+  padding-left: 0.85rem;
+}
+
+/* ---------- Footer ---------- */
+.nav-footer {
+  border-top: 2px solid var(--zbd-border);
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--zbd-muted);
+  background-color: var(--zbd-bg) !important;
 }
