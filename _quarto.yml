@@ -7,7 +7,7 @@ project:
     - "posts/**/*.md"
 
 website:
-  title: "珠宝店札记"
+  title: "jewelryonsale"
   description: "珠宝店札记 (jewelryonsale)"
   site-url: "https://zhubaodian1027.github.io"
   favicon: favicon.svg
