@@ -2,7 +2,7 @@
 title: "Hello Quarto：我的第一篇研究与工程笔记"
 description: "演示数学公式、代码块、侧边批注、流程图与 BibTeX 论文引用的写作模板。"
 date: "2026-12-10"
-categories: [research, coding, notes]
+categories: [blog]
 bibliography: references.bib
 ---
 

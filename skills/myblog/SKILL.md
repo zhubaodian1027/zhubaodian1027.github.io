@@ -14,7 +14,7 @@ description: 一键将笔记、Markdown、Jupyter Notebook 或对话内容整理
 - **文章目录**：`/Users/newshal/T3/blog/posts/YYYY-MM-DD-<english-slug>/`
 - **线上基地址**：`https://zhubaodian1027.github.io/`
 - **GitHub 仓库**：`zhubaodian1027/zhubaodian1027.github.io`
-- **常用标签池**：`research`, `coding`, `papers`, `systems`, `experiments`, `tools`, `notes`（可按主题增补 1–2 个简洁英文标签）
+- **默认分类**：统一只使用 `[blog]`（除非用户明确指定新增或使用其他分类）
 
 ## 执行步骤
 
@@ -33,7 +33,7 @@ description: 一键将笔记、Markdown、Jupyter Notebook 或对话内容整理
 title: "文章标题"
 description: "一到两句精准摘要，展示在首页列表和社交分享卡片中。"
 date: "YYYY-MM-DD"
-categories: [research, coding]
+categories: [blog]
 ---
 ```
 

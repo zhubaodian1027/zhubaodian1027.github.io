@@ -9,7 +9,7 @@
 1. **创建文章目录**：在 `posts/` 下新建 `YYYY-MM-DD-<kebab-case-english-slug>/`（日期默认取当天，slug 用简洁英文短语）。
 2. **写入内容**：
    - Markdown / Quarto 写作生成 `index.qmd`；若源材料是 Jupyter Notebook（`.ipynb`），复制进去并确保首个 Markdown cell 包含完整 YAML frontmatter。
-   - 必需 frontmatter 字段：`title`、`description`（1–2 句精炼摘要，用于首页卡片与社交预览）、`date`（`YYYY-MM-DD`）、`categories`（优先复用：`research`, `coding`, `systems`, `papers`, `experiments`, `tools`, `notes`）。
+   - 必需 frontmatter 字段：`title`、`description`（1–2 句精炼摘要，用于首页卡片与社交预览）、`date`（`YYYY-MM-DD`）、`categories`（默认统一填 `[blog]`，除非用户明确指定新增其他分类）。
    - 如果文章引用论文，顺手把 `.bib` 放同目录并在 frontmatter 加 `bibliography: references.bib`。
    - 图片等静态资源放同目录并使用相对路径引用。
 3. **本地渲染验证（强制）**：

@@ -2,7 +2,7 @@
 title: "commlaude：为什么讲人话的模型才应该当主对话模型"
 description: "记 commlaude 的出发点，以及在真实高强度使用中不断踩坑、随手打磨这套多模型工作流的持续记录。"
 date: "2026-12-10"
-categories: [coding, systems, tools, notes]
+categories: [blog]
 ---
 
 [commlaude](https://github.com/zhubaodian1027/commlaude) 是我在日常写代码、读论文的过程中一点点长出来的多模型编排工具。这里先记下最初为什么要做它，再按时间留一份真实使用里的演进日志。
