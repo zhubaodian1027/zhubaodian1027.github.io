@@ -12,3 +12,12 @@ listing:
 page-layout: full
 title-block-banner: false
 ---
+
+```{=html}
+<section class="zbd-masthead" aria-label="刊头">
+  <div class="zbd-masthead-title" role="heading" aria-level="1">
+    珠宝店札记<span class="zbd-badge">ZINE</span>
+  </div>
+  <p class="zbd-masthead-sub">JEWELRYONSALE</p>
+</section>
+```
