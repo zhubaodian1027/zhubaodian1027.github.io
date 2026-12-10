@@ -17,6 +17,7 @@ website:
     left: "珠宝店札记 · JEWELRYONSALE"
     right: "GITHUB PAGES"
   navbar:
+    title: "jewelryonsale"
     right:
       - text: "INDEX"
         href: index.qmd
