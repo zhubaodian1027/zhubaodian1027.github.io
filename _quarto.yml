@@ -1,15 +1,26 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+    - "posts/**/*.ipynb"
+    - "posts/**/*.md"
 
 website:
   title: "珠宝店札记"
   description: "Coding、Research、论文拆解与工程实验笔记。"
   site-url: "https://zhubaodian1027.github.io"
+  favicon: favicon.svg
   open-graph: true
   twitter-card: true
+  page-footer:
+    left: "珠宝店札记 // CODING & RESEARCH ZINE"
+    right: "BUILT WITH QUARTO · GITHUB PAGES"
   navbar:
     right:
-      - text: "About"
+      - text: "INDEX"
+        href: index.qmd
+      - text: "ABOUT"
         href: about.qmd
       - icon: github
         href: https://github.com/zhubaodian1027
@@ -26,8 +37,8 @@ website:
 format:
   html:
     theme:
-      light: cosmo
-      dark: darkly
+      light: [cosmo, theme-light.scss]
+      dark: [darkly, theme-dark.scss]
     css: styles.css
     toc: true
     toc-depth: 3

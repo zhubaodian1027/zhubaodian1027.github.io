@@ -1,5 +1,5 @@
 # 所有 posts/ 下文章共享的默认配置
 author: "珠宝店"
 freeze: auto
-title-block-banner: true
+title-block-banner: false
 toc: true

@@ -1,0 +1,41 @@
+/*-- scss:defaults --*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&family=Syne:wght@700;800&display=swap');
+
+$body-bg: #0C0C0E;
+$body-color: #F2EFE9;
+$link-color: #D4FF00;
+$link-hover-color: #FFFFFF;
+
+$navbar-bg: #0C0C0E;
+$navbar-fg: #F2EFE9;
+$navbar-hl: #D4FF00;
+
+$code-bg: #1A1A1F;
+$code-color: #D4FF00;
+$code-block-bg: #131317;
+$code-block-border-left: #D4FF00;
+
+$font-family-sans-serif: "Inter", "PingFang SC", "Noto Sans SC", -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+$headings-font-family: "Syne", "Noto Sans SC", "PingFang SC", sans-serif;
+$headings-font-weight: 800;
+
+$border-radius: 0px;
+$border-radius-sm: 0px;
+$border-radius-lg: 0px;
+
+/*-- scss:rules --*/
+
+:root {
+  --zbd-bg: #0C0C0E;
+  --zbd-surface: #141418;
+  --zbd-surface-muted: #1B1B21;
+  --zbd-ink: #F2EFE9;
+  --zbd-muted: #9E9A92;
+  --zbd-border: #3A3A42;
+  --zbd-hairline: rgba(242, 239, 233, 0.16);
+  --zbd-accent: #D4FF00;
+  --zbd-accent-text: #D4FF00;
+  --zbd-accent-ink: #0C0C0E;
+}
